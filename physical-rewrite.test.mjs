@@ -81,7 +81,7 @@ test('recall verifies the same-session replacement window before one composer su
   const er = setup(committed);
   await er.doRecallThenSend(er.target);
   assert.deepEqual(er.calls, [
-    ['fetch', '/dsh-turns-del/physical/turn', { sessionId: 'session-a', turn: 3, physicalOnly: true, promptSeq: 11, promptId: 'durable-user-id' }],
+    ['fetch', '/bubble/physical/turn', { sessionId: 'session-a', turn: 3, promptSeq: 11, promptId: 'durable-user-id' }],
     ['resync'], ['pending', 'session-a', null], ['submit'],
   ]);
   assert.deepEqual(er.getWindow().entries.map(x => x.event.data.id), ['new-prompt']);
@@ -93,7 +93,7 @@ test('edit accepts committed or idempotent acknowledgement without a second subm
     await er.confirmEdit();
     assert.deepEqual(er.calls, [
       ['editing', false],
-      ['fetch', '/dsh-turns-del-edit-regenerate/physical/turn', { sessionId: 'session-a', turn: 3, operationId: '11111111aaaaaaaaaaaaaaaaaaaaaaaa', text: 'edit', physicalOnly: true, promptSeq: 11, promptId: 'durable-user-id' }],
+      ['fetch', '/bubble/physical/edit-regenerate', { sessionId: 'session-a', turn: 3, operationId: '11111111aaaaaaaaaaaaaaaaaaaaaaaa', text: 'edit', promptSeq: 11, promptId: 'durable-user-id' }],
       ['resync'],
     ]);
     assert.deepEqual(er.getWindow().entries.map(x => x.event.data.id), ['new-prompt']);
