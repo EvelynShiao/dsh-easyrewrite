@@ -1,3 +1,7 @@
+> [!WARNING]
+> **ARCHIVED / DEPRECATED (2026-12-15): no longer synced, do not install.**
+> The functionality now ships inside `dsh-session-kit` (built-in Easyrewrite subplugin). This repository is frozen.
+
 <div align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Renzic-Stone/DSH-EasyRewrite/main/assets/logo-dark.png" />

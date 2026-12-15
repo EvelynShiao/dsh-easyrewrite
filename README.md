@@ -1,3 +1,7 @@
+> [!WARNING]
+> **已归档 · 暂时废弃（2026-12-15）：不用同步，不要安装。**
+> 功能已并入 `dsh-session-kit`（内置 Easyrewrite 子插件），本仓冻结，不再维护、不再与本地副本同步。
+
 <div align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Renzic-Stone/DSH-EasyRewrite/main/assets/logo-dark.png" />
